@@ -1,0 +1,12 @@
+%oldchk=01_DNQ_optfreq.chk
+%chk=06_DNQ_ground_scan.chk
+%nprocshared=8
+%mem=14GB
+# opt=ModRedundant CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 6: DNQ ground_scan
+
+0 1
+
+B 10 2 S 17 0.100
+

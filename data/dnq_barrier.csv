@@ -1,0 +1,4 @@
+vs DNQ minimum (job 25),ΔE (kcal/mol),ΔH (kcal/mol),ΔG (kcal/mol),imag. freq (cm⁻¹),Eyring k at 298 K (s⁻¹),t½ at 298 K
+TS (job 26),41.19,38.39,35.99,-92.5,2.58e-14,8.5e+05 years
+singlet carbene + N₂ (28 + 30),41.5,38.38,27.22,none,,
+triplet carbene + N₂ (29 + 30),23.74,20.53,8.99,none,,

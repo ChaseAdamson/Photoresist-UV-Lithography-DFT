@@ -1,0 +1,10 @@
+%oldchk=13_tBu_isobutyrate_optfreq.chk
+%chk=15_tBu_isobutyrate_uv.chk
+%nprocshared=8
+%mem=14GB
+# TD(NStates=20) CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 15: tBu_isobutyrate uv
+
+0 1
+

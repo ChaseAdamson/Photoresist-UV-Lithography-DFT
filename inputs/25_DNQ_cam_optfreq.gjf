@@ -1,0 +1,10 @@
+%oldchk=01_DNQ_optfreq.chk
+%chk=25_DNQ_cam_optfreq.chk
+%nprocshared=8
+%mem=14GB
+# opt freq CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 25: DNQ reactant opt+freq at the scan level (for dG barrier)
+
+0 1
+

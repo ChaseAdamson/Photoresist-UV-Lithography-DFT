@@ -1,0 +1,11 @@
+%mem=14GB
+%nprocshared=8
+%chk=30_N2_optfreq.chk
+# opt freq CAM-B3LYP/6-31+G(d)
+
+Job 30: N2
+
+0 1
+N 0.0 0.0 0.0
+N 0.0 0.0 1.10
+

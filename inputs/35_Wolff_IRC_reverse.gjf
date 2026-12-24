@@ -1,0 +1,10 @@
+%mem=14GB
+%nprocshared=8
+%oldchk=32_DNQcarbene_Wolff_TS.chk
+%chk=35_Wolff_IRC_reverse.chk
+# IRC=(Reverse,RCFC,MaxPoints=100,StepSize=5) CAM-B3LYP/6-31+G(d) Geom=Check Guess=Read
+
+Job 35: IRC from Wolff TS (job 32), reverse direction only (toward ketene, job 33); job 34 forward reached the carbene
+
+0 1
+

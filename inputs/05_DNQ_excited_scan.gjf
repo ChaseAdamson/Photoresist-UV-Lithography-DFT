@@ -1,0 +1,12 @@
+%oldchk=01_DNQ_optfreq.chk
+%chk=05_DNQ_excited_scan.chk
+%nprocshared=8
+%mem=14GB
+# opt=ModRedundant TD(Root=1,NStates=6) CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 5: DNQ excited_scan
+
+0 1
+
+B 10 2 S 17 0.100
+

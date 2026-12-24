@@ -1,0 +1,10 @@
+%oldchk=01_DNQ_optfreq.chk
+%chk=03_DNQ_uv.chk
+%nprocshared=8
+%mem=14GB
+# TD(NStates=20) CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 3: DNQ uv (rerun NStates=20: 10 states only reached 217 nm)
+
+0 1
+

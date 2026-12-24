@@ -1,0 +1,10 @@
+%oldchk=09_tBoc_cresol_optfreq.chk
+%chk=11_tBoc_cresol_uv.chk
+%nprocshared=8
+%mem=14GB
+# TD(NStates=20) CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 11: tBoc_cresol uv
+
+0 1
+

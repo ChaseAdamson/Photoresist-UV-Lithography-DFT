@@ -1,0 +1,12 @@
+%mem=14GB
+%nprocshared=8
+%chk=37_water_cam_optfreq.chk
+# opt freq CAM-B3LYP/6-31+G(d)
+
+Job 37: water gas phase at CAM-B3LYP/6-31+G(d), for ketene + H2O -> acid
+
+0 1
+O    -0.000000     0.119124     0.000000
+H     0.767985    -0.476494    -0.000000
+H    -0.767985    -0.476494    -0.000000
+

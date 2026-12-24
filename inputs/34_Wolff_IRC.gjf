@@ -1,0 +1,10 @@
+%mem=14GB
+%nprocshared=8
+%oldchk=32_DNQcarbene_Wolff_TS.chk
+%chk=34_Wolff_IRC.chk
+# IRC=(RCFC,MaxPoints=100,StepSize=5) CAM-B3LYP/6-31+G(d) Geom=Check Guess=Read
+
+Job 34: IRC from Wolff TS (job 32): should connect carbene (job 28) and ketene (job 33)
+
+0 1
+

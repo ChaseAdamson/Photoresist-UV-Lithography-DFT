@@ -1,0 +1,2 @@
+quantity,calc (kcal/mol),expt (kcal/mol),expt basis,calc − expt
+ΔG(p-cresol) − ΔG(isobutyric),11.12,7.39,"pKa 10.26 (p-cresol; Pearce & Simkins, Can. J. Chem. 46, 241 (1968)), 4.84 (isobutyric; Kortüm et al., IUPAC Dissociation Constants of Organic Acids in Aqueous Solution, Butterworths (1961)); both via PubChem/HSDB",3.73

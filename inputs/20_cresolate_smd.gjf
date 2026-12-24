@@ -1,0 +1,9 @@
+%mem=14GB
+%nprocshared=8
+%chk=20_cresolate_smd.chk
+# opt=VeryTight freq B3LYP/6-31+G(d) SCRF=(SMD,Solvent=Water) Geom=Check Guess=Read
+
+Job 20: cresolate smd (run 3: VeryTight from run 2 geometry; run 2 had -16.3 cm-1 methyl rotor)
+
+-1 1
+

@@ -1,0 +1,10 @@
+molecule,band,scaled freq (cm⁻¹),IR intensity (km/mol)
+DNQ,diazo N≡N stretch,2145.0,958.0
+DNQ,C=O stretch,1657.9,189.1
+indene3COOH,O–H stretch,3548.5,70.3
+indene3COOH,C=O stretch,1742.7,266.4
+tBoc_cresol,C=O stretch,1750.9,227.1
+pcresol,O–H stretch,3600.7,39.4
+tBu_isobutyrate,C=O stretch,1732.2,182.1
+isobutyric,O–H stretch,3536.2,42.6
+isobutyric,C=O stretch,1769.2,252.0

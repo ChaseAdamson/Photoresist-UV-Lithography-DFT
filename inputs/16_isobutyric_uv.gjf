@@ -1,0 +1,10 @@
+%oldchk=14_isobutyric_optfreq.chk
+%chk=16_isobutyric_uv.chk
+%nprocshared=8
+%mem=14GB
+# TD(NStates=20) CAM-B3LYP/6-31+G(d) Geom=Check
+
+Job 16: isobutyric uv
+
+0 1
+

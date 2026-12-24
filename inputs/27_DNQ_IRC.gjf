@@ -1,0 +1,10 @@
+%mem=14GB
+%nprocshared=8
+%oldchk=26_DNQ_TS.chk
+%chk=27_DNQ_IRC.chk
+# IRC=(RCFC,MaxPoints=100,StepSize=3) CAM-B3LYP/6-31+G(d) Geom=Check Guess=Read
+
+Job 27: DNQ IRC from job 26 TS (both directions), rerun StepSize=3
+
+0 1
+
